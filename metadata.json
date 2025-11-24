@@ -1,0 +1,5 @@
+{
+  "name": "School Pro",
+  "description": "A comprehensive school result management system with marks entry, automated grading, ledger printing, and AI-powered student performance analysis.",
+  "requestFramePermissions": []
+}
